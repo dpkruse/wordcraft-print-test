@@ -26,10 +26,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Check out craft-fonts
-        uses: storytold/craft-common-actions/actions/checkout-craft-fonts@f5141455aac7b2eb4708aa259d8ffcdf10fde939
+        uses: storytold/craft-common-actions/actions/checkout-craft-fonts@3fe7aa009c15e57932497b5e6d00bf20f781e5ec
         with:
           ref: b076417b5880bd4154bd22f00695b1d28c6bea83
-      - uses: storytold/craft-common-actions/actions/checkout-craft-i18n@f5141455aac7b2eb4708aa259d8ffcdf10fde939
+      - uses: storytold/craft-common-actions/actions/checkout-craft-i18n@3fe7aa009c15e57932497b5e6d00bf20f781e5ec
       - uses: step-security/dtolnay-rust-toolchain@8dd607977d06adf4ed49b190381e74c17a9dd25f # v1.0.0
         with:
           toolchain: stable
